@@ -4,10 +4,15 @@
 
 soong_namespace {
     imports: [
+        "device/xiaomi/sdm660-common",
+        "hardware/qcom-caf/common/libqti-perfd-client",
         "hardware/qcom-caf/sdm660",
+        "hardware/qcom-caf/wlan",
         "hardware/xiaomi",
-        "vendor/xiaomi/lavender",
-        "vendor/xiaomi/sdm660-common",
+        "vendor/qcom/opensource/commonsys/display",
+        "vendor/qcom/opensource/commonsys-intf/display",
+        "vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um",
+        "vendor/qcom/opensource/dataservices",
         "vendor/qcom/opensource/display",
     ],
 }
@@ -6317,6 +6322,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/soundfx/libdirac.so",
             ],
             shared_libs: [
+                "liglog",
                 "liblog",
                 "libDiracAPI_SHARED",
                 "libcutils",
