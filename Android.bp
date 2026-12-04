@@ -6322,7 +6322,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/soundfx/libdirac.so",
             ],
             shared_libs: [
-                "liglog",
+                "liblog",
                 "liblog",
                 "libDiracAPI_SHARED",
                 "libcutils",
