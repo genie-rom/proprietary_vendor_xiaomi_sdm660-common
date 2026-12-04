@@ -6323,7 +6323,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "liblog",
                 "libDiracAPI_SHARED",
                 "libcutils",
                 "libutils",
